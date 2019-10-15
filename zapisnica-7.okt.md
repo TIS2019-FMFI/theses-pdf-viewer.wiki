@@ -4,10 +4,10 @@ dátum: 7. oktober 2018
 
 prítomní:
 
-Slim Shady
-Kormuth Matej
-Krempaská Iveta
-Peter Tamáš
+* Slim Shady
+* Kormuth Matej
+* Krempaská Iveta
+* Peter Tamáš
 
 # Agenda
 * Úvod
