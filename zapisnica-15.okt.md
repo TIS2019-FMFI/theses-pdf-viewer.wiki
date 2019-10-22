@@ -1,5 +1,5 @@
 # Zápisnica stretnutia tímu
-dátum: 15. oktober 2018
+dátum: 15. oktober 2019
 čas: 11:30
 
 prítomní:
