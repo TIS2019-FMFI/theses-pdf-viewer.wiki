@@ -6,7 +6,6 @@ prítomní:
 
 * Krempaská Iveta
 * Peter Tamáš
-* Slim Shady
 * Kormuth Matej
 
 # Agenda
