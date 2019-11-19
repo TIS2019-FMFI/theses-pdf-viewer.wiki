@@ -29,6 +29,7 @@ Dohodli sme sa na tom, ze:
 - Tvorba testovacích scenárov
 - Zapracovanie prípadných pripomienok do návrhu a diagramov
 - Predbežné rozdelenie jednotlivých častí implementácie
+- Požiadame cvičiaceho o pridanie Árona do našej skupiny
 
 # Naplánované úlohy
 - Aktualizácia repozitáru na githube
