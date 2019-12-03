@@ -31,6 +31,7 @@ Dohodli sme sa na tom, ze:
 - Požiadame cvičiaceho o pripomienky, ktoré následne zapracujeme do projektu
 
 # Naplánované úlohy
-- Ivet pokračuje v tvorbe testovacích scenárov a zapojí sa do implementácie BackEndu
+- Ivet pokračuje v tvorbe testovacích scenárov a zapojí sa do implementácie BackEndu, parsovanie url
 - Matej zapracuje pripomienky do FrontEnd
-- Peter a Áron dokončia implementáciu BackEnde
+- Peter navrhne pracovanie s file systémom 
+- Áron spojenie FrontEnd s BackEnd
